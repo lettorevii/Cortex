@@ -1,0 +1,311 @@
+{
+  "stats": {
+    "totalCVs": 247,
+    "analyzedToday": 12,
+    "activeJobs": 18,
+    "interviewsCompleted": 74,
+    "avgMatchScore": 78,
+    "pendingReviews": 23
+  },
+  "recentActivity": [
+    {
+      "id": 1,
+      "type": "cv",
+      "title": "Ahmet Yılmaz",
+      "description": "Senior Frontend Developer pozisyonu için CV analizi tamamlandı",
+      "timestamp": "2026-04-28T09:15:00Z",
+      "status": "completed"
+    },
+    {
+      "id": 2,
+      "type": "interview",
+      "title": "Zeynep Kaya",
+      "description": "Product Manager pozisyonu için ön görüşme tamamlandı",
+      "timestamp": "2026-04-28T08:45:00Z",
+      "status": "completed"
+    },
+    {
+      "id": 3,
+      "type": "cv",
+      "title": "Mehmet Demir",
+      "description": "Backend Developer CV'si AI tarafından inceleniyor",
+      "timestamp": "2026-04-28T08:20:00Z",
+      "status": "pending"
+    },
+    {
+      "id": 4,
+      "type": "job",
+      "title": "Ayşe Şahin",
+      "description": "UX Designer pozisyonu için aday eşleştirme yapıldı",
+      "timestamp": "2026-04-28T07:50:00Z",
+      "status": "completed"
+    },
+    {
+      "id": 5,
+      "type": "interview",
+      "title": "Can Öztürk",
+      "description": "DevOps Engineer teknik görüşme tamamlandı",
+      "timestamp": "2026-04-28T06:30:00Z",
+      "status": "completed"
+    },
+    {
+      "id": 6,
+      "type": "cv",
+      "title": "Elif Yıldız",
+      "description": "Data Scientist CV analizi başlatıldı",
+      "timestamp": "2026-04-28T05:45:00Z",
+      "status": "pending"
+    },
+    {
+      "id": 7,
+      "type": "job",
+      "title": "Burak Arslan",
+      "description": "Full Stack Developer ilanı yayınlandı",
+      "timestamp": "2026-04-27T16:20:00Z",
+      "status": "completed"
+    },
+    {
+      "id": 8,
+      "type": "cv",
+      "title": "Selin Aydın",
+      "description": "UI/UX Designer CV'si yüksek eşleşme skoruyla onaylandı",
+      "timestamp": "2026-04-27T15:10:00Z",
+      "status": "completed"
+    }
+  ],
+  "topCandidates": [
+    {
+      "id": 1,
+      "name": "Elif Yıldırım",
+      "position": "Senior Full Stack Developer",
+      "matchScore": 94,
+      "status": "interview",
+      "skills": ["React", "Node.js", "TypeScript", "PostgreSQL"],
+      "experience": "8 yıl",
+      "education": "Bilgisayar Mühendisliği - ODTÜ"
+    },
+    {
+      "id": 2,
+      "name": "Burak Arslan",
+      "position": "Product Manager",
+      "matchScore": 91,
+      "status": "review",
+      "skills": ["Product Strategy", "Agile", "Data Analysis", "User Research"],
+      "experience": "6 yıl",
+      "education": "Endüstri Mühendisliği - Boğaziçi"
+    },
+    {
+      "id": 3,
+      "name": "Selin Aydın",
+      "position": "UX/UI Designer",
+      "matchScore": 88,
+      "status": "review",
+      "skills": ["Figma", "User Research", "Prototyping", "Design Systems"],
+      "experience": "5 yıl",
+      "education": "Grafik Tasarım - Mimar Sinan"
+    },
+    {
+      "id": 4,
+      "name": "Emre Çelik",
+      "position": "Data Scientist",
+      "matchScore": 85,
+      "status": "new",
+      "skills": ["Python", "Machine Learning", "TensorFlow", "SQL"],
+      "experience": "4 yıl",
+      "education": "Matematik - İTÜ"
+    },
+    {
+      "id": 5,
+      "name": "Deniz Koç",
+      "position": "DevOps Engineer",
+      "matchScore": 82,
+      "status": "new",
+      "skills": ["Kubernetes", "Docker", "AWS", "CI/CD"],
+      "experience": "5 yıl",
+      "education": "Bilgisayar Mühendisliği - Hacettepe"
+    },
+    {
+      "id": 6,
+      "name": "Merve Şahin",
+      "position": "Backend Developer",
+      "matchScore": 80,
+      "status": "new",
+      "skills": ["Java", "Spring Boot", "Microservices", "MongoDB"],
+      "experience": "4 yıl",
+      "education": "Yazılım Mühendisliği - ODTÜ"
+    },
+    {
+      "id": 7,
+      "name": "Kerem Yılmaz",
+      "position": "Mobile Developer",
+      "matchScore": 78,
+      "status": "review",
+      "skills": ["React Native", "iOS", "Android", "Firebase"],
+      "experience": "3 yıl",
+      "education": "Bilgisayar Mühendisliği - Bilkent"
+    },
+    {
+      "id": 8,
+      "name": "Aylin Demir",
+      "position": "QA Engineer",
+      "matchScore": 76,
+      "status": "new",
+      "skills": ["Selenium", "Jest", "API Testing", "Automation"],
+      "experience": "3 yıl",
+      "education": "Bilgisayar Mühendisliği - Koç"
+    }
+  ],
+  "hiringProcess": {
+    "cvReview": {
+      "avgDays": 2.5,
+      "progress": 65
+    },
+    "preInterview": {
+      "avgDays": 1.8,
+      "progress": 45
+    },
+    "technicalInterview": {
+      "avgDays": 3.2,
+      "progress": 80
+    },
+    "decisionProcess": {
+      "avgDays": 1.5,
+      "progress": 38
+    }
+  },
+  "departmentDistribution": [
+    {
+      "name": "Yazılım Geliştirme",
+      "count": 12,
+      "progress": 75
+    },
+    {
+      "name": "Ürün Yönetimi",
+      "count": 5,
+      "progress": 31
+    },
+    {
+      "name": "Tasarım",
+      "count": 3,
+      "progress": 19
+    },
+    {
+      "name": "Pazarlama",
+      "count": 4,
+      "progress": 25
+    },
+    {
+      "name": "Veri Bilimi",
+      "count": 6,
+      "progress": 38
+    }
+  ],
+  "successMetrics": {
+    "cvAcceptanceRate": 68,
+    "interviewSuccessRate": 82,
+    "offerAcceptanceRate": 91,
+    "retentionRate90Days": 95
+  },
+  "activeJobs": [
+    {
+      "id": 1,
+      "title": "Senior Frontend Developer",
+      "department": "Yazılım Geliştirme",
+      "applicants": 45,
+      "status": "active",
+      "postedDate": "2026-04-15",
+      "priority": "high"
+    },
+    {
+      "id": 2,
+      "title": "Product Manager",
+      "department": "Ürün Yönetimi",
+      "applicants": 32,
+      "status": "active",
+      "postedDate": "2026-04-18",
+      "priority": "high"
+    },
+    {
+      "id": 3,
+      "title": "UX/UI Designer",
+      "department": "Tasarım",
+      "applicants": 28,
+      "status": "active",
+      "postedDate": "2026-04-20",
+      "priority": "medium"
+    },
+    {
+      "id": 4,
+      "title": "Backend Developer",
+      "department": "Yazılım Geliştirme",
+      "applicants": 38,
+      "status": "active",
+      "postedDate": "2026-04-12",
+      "priority": "high"
+    },
+    {
+      "id": 5,
+      "title": "Data Scientist",
+      "department": "Veri Bilimi",
+      "applicants": 24,
+      "status": "active",
+      "postedDate": "2026-04-22",
+      "priority": "medium"
+    },
+    {
+      "id": 6,
+      "title": "DevOps Engineer",
+      "department": "Yazılım Geliştirme",
+      "applicants": 19,
+      "status": "active",
+      "postedDate": "2026-04-25",
+      "priority": "high"
+    }
+  ],
+  "interviewSchedule": [
+    {
+      "id": 1,
+      "candidateName": "Elif Yıldırım",
+      "position": "Senior Full Stack Developer",
+      "interviewType": "Technical",
+      "date": "2026-04-29",
+      "time": "10:00",
+      "interviewer": "Ahmet Kaya",
+      "status": "scheduled"
+    },
+    {
+      "id": 2,
+      "candidateName": "Burak Arslan",
+      "position": "Product Manager",
+      "interviewType": "Behavioral",
+      "date": "2026-04-29",
+      "time": "14:00",
+      "interviewer": "Zeynep Demir",
+      "status": "scheduled"
+    },
+    {
+      "id": 3,
+      "candidateName": "Selin Aydın",
+      "position": "UX/UI Designer",
+      "interviewType": "Portfolio Review",
+      "date": "2026-04-30",
+      "time": "11:00",
+      "interviewer": "Can Öztürk",
+      "status": "scheduled"
+    }
+  ],
+  "monthlyTrends": {
+    "applications": [
+      { "month": "Ocak", "count": 156 },
+      { "month": "Şubat", "count": 178 },
+      { "month": "Mart", "count": 203 },
+      { "month": "Nisan", "count": 247 }
+    ],
+    "hires": [
+      { "month": "Ocak", "count": 8 },
+      { "month": "Şubat", "count": 12 },
+      { "month": "Mart", "count": 15 },
+      { "month": "Nisan", "count": 18 }
+    ]
+  }
+}
